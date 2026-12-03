@@ -84,6 +84,38 @@
         "city": "1231"
       },
       "id": 5
+    },
+    {
+      "name": "anh chàng mọng nước",
+      "email": "mongnuoc@gmail.com",
+      "password": "mongnuoc123@",
+      "id": 6
+    },
+    {
+      "id": 7,
+      "username": "demo",
+      "email": "demo@gmail.com",
+      "password": "$2a$10$Qxrkzequ4a.q679Ef8nLEeqJ6FTwH4nq069p0N9L6VZMshiZ.0qrS"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Áo thun Vue.js",
+      "price": 199000,
+      "description": "Áo thun cotton in logo Vue.js, dùng cho bài dynamic route.",
+      "category": "Thời trang",
+      "quantity": 25,
+      "imageUrl": "https://placehold.co/480x320/png?text=Ao+thun+Vue"
+    },
+    {
+      "id": 2,
+      "name": "Sách Front-end Framework",
+      "price": 150000,
+      "description": "Tài liệu học Vue Router và xác thực bằng token.",
+      "category": "Sách",
+      "quantity": 12,
+      "imageUrl": "https://placehold.co/480x320/png?text=Sach+Front-end"
     }
   ]
 }
